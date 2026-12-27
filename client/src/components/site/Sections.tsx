@@ -16,7 +16,7 @@ import {
   Star,
 } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { GAME_IMGS, HERO_IMG } from "@/i18n/translations";
+import { ABOUT_IMG, GAME_IMGS, HERO_IMG } from "@/i18n/translations";
 import { cn } from "@/lib/utils";
 
 const fadeUp = {
@@ -164,6 +164,10 @@ export function Games() {
             {t.games.title}
           </h2>
           <p className="mt-4 max-w-2xl text-violet-100/70">{t.games.subtitle}</p>
+          <p className="mt-4 inline-flex items-center gap-2 rounded-full border border-amber-400/30 bg-amber-400/10 px-4 py-2 text-sm font-semibold text-amber-200">
+            <span className="size-2 animate-pulse rounded-full bg-amber-300" />
+            {t.games.statusNote}
+          </p>
         </motion.div>
 
         <div className="mt-14 grid gap-8 md:grid-cols-3">
@@ -283,7 +287,7 @@ export function About() {
             <div className="absolute -inset-3 rounded-[2rem] bg-gradient-to-br from-violet-600/40 via-blue-500/20 to-sky-400/30 blur-xl" />
             <div className="relative overflow-hidden rounded-[2rem] border border-white/15">
               <img
-                src={HERO_IMG}
+                src={ABOUT_IMG}
                 alt={t.about.founderName}
                 loading="lazy"
                 className="aspect-[4/3] w-full object-cover"

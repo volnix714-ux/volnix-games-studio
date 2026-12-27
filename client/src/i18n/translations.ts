@@ -1,6 +1,9 @@
 export type Lang = "en" | "ar";
 
 export const HERO_IMG =
+  "/manus-storage/public/async-images/AQIXGVRwtTKRkUXREb9bPZ/image-1.webp";
+// Previous hero artwork kept for the About section founder card
+export const ABOUT_IMG =
   "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-1.webp";
 export const GAME_IMGS = [
   "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-2.webp",
@@ -38,7 +41,8 @@ const en = {
     title: "Featured Titles",
     subtitle:
       "Every VOLNIX title is hand-crafted with bold art, thrilling gameplay and stories players remember.",
-    playNow: "Coming Soon",
+    playNow: "Still Working (No Updates)",
+    statusNote: "Still working — no updates yet. Our team is crafting these worlds behind the scenes. Stay tuned!",
     items: [
       {
         title: "Neon Drift Legends",
@@ -151,7 +155,8 @@ const ar = {
     title: "ألعاب مميزة",
     subtitle:
       "كل لعبة من ألعاب VOLNIX مصممة بعناية بفن جريء ولعب مشوق وقصص لا ينساها اللاعبون.",
-    playNow: "قريبًا",
+    playNow: "ما زلنا نعمل عليها (لا تحديثات بعد)",
+    statusNote: "ما زلنا نعمل عليها — لا توجد تحديثات بعد. فريقنا يبني هذه العوالم خلف الكواليس. ترقّبونا!",
     items: [
       {
         title: "أساطير دريفت النيون",
