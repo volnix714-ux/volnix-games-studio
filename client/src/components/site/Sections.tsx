@@ -378,7 +378,7 @@ export function Contact() {
     e.preventDefault();
     const subject = encodeURIComponent(`VOLNIX — ${name || "New message"}`);
     const body = encodeURIComponent(`${message}\n\n— ${name}\n${email}`);
-    window.location.href = `mailto:twoshots1771@gmail.com?subject=${subject}&body=${body}`;
+    window.location.href = `mailto:volnix714@gmail.com?subject=${subject}&body=${body}`;
     setSent(true);
     window.setTimeout(() => setSent(false), 4000);
   };
@@ -423,11 +423,11 @@ export function Contact() {
                 <span className="text-sm font-semibold">{t.contact.emailLabel}</span>
               </div>
               <a
-                href="mailto:twoshots1771@gmail.com"
+                href="mailto:volnix714@gmail.com"
                 className="mt-2 block text-white transition hover:text-sky-200"
                 dir="ltr"
               >
-                twoshots1771@gmail.com
+                volnix714@gmail.com
               </a>
             </div>
             <div className="rounded-2xl border border-white/10 bg-white/[0.04] p-5">
