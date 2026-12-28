@@ -43,8 +43,8 @@ const en = {
     title: "Featured Titles",
     subtitle:
       "Every VOLNIX title is hand-crafted with bold art, thrilling gameplay and stories players remember.",
-    playNow: "No Updates",
-    statusNote: "No updates at the moment — we don't have games in progress right now. New projects will be announced here soon. Stay tuned!",
+    playNow: "We will announce soon",
+    statusNote: "We will announce our games soon — stay tuned!",
     items: [
       {
         title: "Neon Drift Legends",
@@ -157,8 +157,8 @@ const ar = {
     title: "ألعاب مميزة",
     subtitle:
       "كل لعبة من ألعاب VOLNIX مصممة بعناية بفن جريء ولعب مشوق وقصص لا ينساها اللاعبون.",
-    playNow: "لا تحديثات",
-    statusNote: "لا توجد تحديثات حاليًا — لا توجد ألعاب قيد التطوير الآن. سيتم الإعلان عن مشاريع جديدة هنا قريبًا. ترقّبونا!",
+    playNow: "سنعلن قريبًا",
+    statusNote: "سنعلن عن ألعابنا قريبًا — ترقّبونا!",
     items: [
       {
         title: "أساطير دريفت النيون",
