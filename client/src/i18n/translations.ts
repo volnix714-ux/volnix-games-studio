@@ -1,14 +1,16 @@
 export type Lang = "en" | "ar";
 
-export const HERO_IMG =
-  "/manus-storage/public/async-images/AQIXGVRwtTKRkUXREb9bPZ/image-1.webp";
-// Previous hero artwork kept for the About section founder card
-export const ABOUT_IMG =
-  "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-1.webp";
+const BASE = import.meta.env.BASE_URL || "/";
+const img = (name: string) => `${BASE}images/${name}`;
+
+// Hero background wallpaper (new VOLNIX purple/blue artwork, stored in repo for GitHub Pages)
+export const HERO_IMG = img("wallpaper-new.jpg");
+// About-section founder card artwork
+export const ABOUT_IMG = img("hero-original.jpg");
 export const GAME_IMGS = [
-  "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-2.webp",
-  "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-3.webp",
-  "/manus-storage/public/async-images/lJtY0AVx3rUmwPKeXMaxi0/image-4.webp",
+  img("game-neon-racer.jpg"),
+  img("game-desert-quest.jpg"),
+  img("game-galaxy-defense.jpg"),
 ];
 
 const en = {

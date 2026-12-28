@@ -34,7 +34,7 @@ export function Navbar() {
       <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6">
         <a href="#home" className="flex items-center gap-2.5" aria-label="VOLNIX">
           <img
-            src="/images/volnix-icon.png"
+            src={`${import.meta.env.BASE_URL || "/"}images/volnix-icon.png`}
             alt="VOLNIX logo"
             className="size-10 rounded-lg object-cover shadow-[0_0_18px_rgba(124,58,237,0.55)]"
           />

@@ -171,6 +171,9 @@ function vitePluginPublicPlatformConfig(): Plugin {
 const plugins = [vitePluginPublicPlatformConfig(), react(), tailwindcss(), jsxLocPlugin(), vitePluginManusDebugCollector()];
 
 export default defineConfig({
+  // GitHub Pages serves this repo under /volnix-games-studio/ — VITE_BASE is set
+  // by .github/workflows/deploy.yml. Manus Preview/publish leaves it unset (root).
+  base: process.env.VITE_BASE || "/",
   plugins,
   resolve: {
     alias: {

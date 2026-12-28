@@ -495,7 +495,7 @@ export function Footer() {
       <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <div className="flex flex-col items-center text-center">
           <img
-            src="/images/volnix-logo.png"
+            src={`${import.meta.env.BASE_URL || "/"}images/volnix-logo.png`}
             alt="VOLNIX"
             className="h-36 w-auto rounded-2xl object-contain shadow-[0_0_35px_rgba(124,58,237,0.35)] sm:h-44"
           />
